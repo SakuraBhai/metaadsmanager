@@ -4,7 +4,7 @@ const uid=()=>String(Date.now()).slice(-9)+String(Math.floor(Math.random()*1e6))
 const iso=d=>{d=new Date(d);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const addDays=(s,n)=>{const d=new Date(s+'T12:00');d.setDate(d.getDate()+n);return iso(d)};
 const today=()=>iso(Date.now());
-const OBJ={Awareness:['Reach','Show ads to people most likely to remember them'],Traffic:['Website Subscribe','Send people to a website or app'],Engagement:['Messaging conversations','Get more messages and interactions'],Leads:['Website leads','Collect leads for your business'],'App promotion':['App installs','Get people to install your app'],Sales:['Website purchases','Find people likely to buy']};
+const OBJ={Awareness:['Reach','Show ads to people most likely to remember them'],Traffic:['Website Subscribe','Send people to a website or app'],Engagement:['Messaging conversations','Get more messages and interactions'],Leads:['Website leads','Collect leads for your business'],'App promotion':['App installs','Get people to install your app'],Sales:['Website Subscribe','Find people likely to buy']};
 const CTAS=['Learn more','Shop now','Sign up','Subscribe','Contact us','Download'];
 const ATTR=['7-day click, 1-day view','7-day click','1-day click'];
 function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
