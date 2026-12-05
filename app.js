@@ -30,7 +30,7 @@ const COL={
  actions:['Actions',170,o=>{const n=o.deleted?0:errorsOf(o).length;return[(n?`<button class="err" data-a="errors" data-id="${o.id}">Ad errors</button> `:'')+(o.draft||o.unpub?'<span class="edt">Unpublished</span>':''),'']},o=>errorsOf(o).length],
  attr:['Attribution setting',150,o=>[esc(V(campOf(o)).attr),'All conversions'],o=>V(campOf(o)).attr],
  results:['Results',160,(o,m,t)=>[m.results?fmt(m.results):dash,t],(o,m)=>m.results,1,1],
- cpr:['Cost per result',160,(o,m,t)=>[m.results?money(m.spend/m.results):dash,'Per '+(t=='Website Subscribe'?t:t=='Website purchases'?'website subscription':t.toLowerCase())],(o,m)=>div(m.spend,m.results)??-1,1,1],
+ cpr:['Cost per result',160,(o,m,t)=>[m.results?money(m.spend/m.results):dash,'Per '+(t=='Website Subscribe'?'website subscription':t.toLowerCase())],(o,m)=>div(m.spend,m.results)??-1,1,1],
  budget:['Budget',180,o=>budgetOf(o).map(esc),o=>V(o).budget||0,1],
  spend:['Amount spent',130,(o,m)=>[money(m.spend),''],(o,m)=>m.spend,1,1],
  imp:['Impressions',120,(o,m)=>[m.imp?fmt(m.imp):dash,''],(o,m)=>m.imp,1,1],
